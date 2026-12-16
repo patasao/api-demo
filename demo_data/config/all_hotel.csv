@@ -1,0 +1,4 @@
+country,site_id,hotel_name,status,is_long_stay,fiscal_month
+UK,FSRIVER,Fablestay Riverside,active,False,4
+UK,FSOLDTWN,Fablestay Old Town,active,False,4
+TH,FSBEACH,Fablestay Beach Resort,active,False,1

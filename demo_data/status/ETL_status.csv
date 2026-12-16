@@ -1,0 +1,17 @@
+run_id,run_at,step,group_id,site_id,stream,status,message
+2026-12-09T17:53:48,2026-12-09T17:53:48,hotel_info,FSH,FSOLDTWN,blockdayuploads,SKIPPED,no blockdayuploads stream at the PMS
+2026-12-09T17:53:48,2026-12-09T17:53:48,hotel_info,FSH,FSOLDTWN,allotmentsnapshot,SKIPPED,no allotmentsnapshot stream at the PMS
+2026-12-09T17:53:48,2026-12-09T17:55:57,backfill,FSH,FSOLDTWN,blockdays,SKIPPED,no blockdays stream at the PMS
+2026-12-09T17:53:48,2026-12-09T17:55:57,backfill,FSH,FSOLDTWN,allotments,SKIPPED,no allotments stream at the PMS
+2026-12-09T17:57:13,2026-12-09T17:57:13,extract,FSH,FSOLDTWN,maintenancewindows,SKIPPED,no maintenancewindows stream at the PMS
+2026-12-09T17:57:13,2026-12-09T17:57:13,extract,FSH,FSBEACH,maintenancewindows,SKIPPED,no maintenancewindows stream at the PMS
+2026-12-09T17:57:13,2026-12-09T17:57:15,extract,FSH,FSOLDTWN,blockdays,SKIPPED,no blockdays stream at the PMS
+2026-12-09T17:57:13,2026-12-09T17:57:15,extract,FSH,FSOLDTWN,allotments,SKIPPED,no allotments stream at the PMS
+2026-12-09T17:57:13,2026-12-09T17:57:15,extract,FSH,FSRIVER,allotments,SKIPPED,no allotments stream at the PMS
+2026-12-09T17:57:13,2026-12-09T17:58:16,transform,FSH,FSRIVER,,OK,transformed
+2026-12-09T17:57:13,2026-12-09T17:58:16,clean,FSH,FSOLDTWN,blockdays,SKIPPED,no blockdays data
+2026-12-09T17:57:13,2026-12-09T17:58:16,clean,FSH,FSOLDTWN,blockdayuploads,SKIPPED,no blockdayuploads data
+2026-12-09T17:57:13,2026-12-09T17:58:16,clean,FSH,FSOLDTWN,allotments,SKIPPED,no allotments data
+2026-12-09T17:57:13,2026-12-09T17:58:16,clean,FSH,FSOLDTWN,allotmentsnapshot,SKIPPED,no allotmentsnapshot data
+2026-12-09T17:57:13,2026-12-09T17:58:49,transform,FSH,FSOLDTWN,,OK,transformed
+2026-12-09T17:57:13,2026-12-09T17:59:56,transform,FSH,FSBEACH,,OK,transformed

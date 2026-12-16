@@ -1,0 +1,11 @@
+# Streamlit's stock red accent is replaced with the brand's navy, so no red
+# appears on widgets, tabs, spinners or focus rings.
+[theme]
+primaryColor = "#1E2F45"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#E3EAF2"
+textColor = "#1E2F45"
+font = "sans serif"
+
+[server]
+headless = true

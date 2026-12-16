@@ -1,0 +1,8 @@
+site_id,eod_segment,svc_rate
+FSBEACH,Actual&Forecast Revenue,0.1
+FSBEACH,Room Budget,0.1
+FSBEACH,Rooms Charge,0.1
+FSBEACH,Food (Breakfast),0.1
+FSBEACH,Food (Lunch),0.1
+FSBEACH,Food (Dinner),0.1
+FSBEACH,Beverage (Dinner),0.1

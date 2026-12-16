@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# OS / IDE files
+.DS_Store
+.vscode/
+
+# Streamlit secrets (the demo needs none)
+.streamlit/secrets*.toml
+
+# AI tooling
+.claude
+.superpowers/
+
+# Pipeline run artefacts (rebuilt by scripts/run_demo_pipeline.py)
+log/
+.backfill_cache/
+.backfill_work/
+*.part
+
+# Mock API store (rebuilt by scripts/generate_demo_data.py)
+demo_data/mock_api/
+demo_data/raw/FSH/*/temp/

@@ -1,0 +1,7 @@
+email,site_id,role
+demo.admin@example.com,ALL,Admin
+revenue.manager@example.com,ALL,
+gm.riverside@example.com,FSRIVER,
+gm.oldtown@example.com,FSOLDTWN,
+gm.beach@example.com,FSBEACH,
+former.staff@example.com,FSRIVER,

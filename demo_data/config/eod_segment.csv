@@ -1,0 +1,78 @@
+site_id,major_segment,segment,code
+FSRIVER,Room Revenues,Rooms Charge,RM100
+FSRIVER,Room Revenues,Extra Bed,RM110
+FSRIVER,Other Room Revenues,Cancellation Charge,RM200
+FSRIVER,Other Room Revenues,Non-Arrival/No Show,RM210
+FSRIVER,Other Room Revenues,Misc. Room(s) Revenue,RM220
+FSRIVER,Food Revenues,Food (Breakfast),FB100
+FSRIVER,Food Revenues,Food (Lunch),FB110
+FSRIVER,Food Revenues,Food (Dinner),FB120
+FSRIVER,Beverage Revenues,Beverage (Breakfast),FB200
+FSRIVER,Beverage Revenues,Beverage (Lunch),FB210
+FSRIVER,Beverage Revenues,Beverage (Dinner),FB220
+FSRIVER,Other F&B Revenues,Room Service & Minibar,FB300
+FSRIVER,Other F&B Revenues,Other F&B Revenue,FB310
+FSRIVER,Other F&B Revenues,Room Hire,FB320
+FSRIVER,Miscellaneous Revenues,Laundry,MS100
+FSRIVER,Miscellaneous Revenues,Car Park,MS110
+FSRIVER,Business Centre,Equipment Rental,BC100
+FSRIVER,Other Income,Shop Rental,OI100
+FSRIVER,Other Income,Miscellaneous Others,OI110
+FSRIVER,Tips & Service Charge,Accrued Tips,TP100
+FSRIVER,Collections,Credit Card,PY100
+FSRIVER,Collections,Cash,PY110
+FSRIVER,Collections,BACS,PY120
+FSRIVER,Collections,City Ledger,PY130
+FSOLDTWN,Room Revenues,Rooms Charge,RM100
+FSOLDTWN,Room Revenues,Extra Bed,RM110
+FSOLDTWN,Other Room Revenues,Cancellation Charge,RM200
+FSOLDTWN,Other Room Revenues,Non-Arrival/No Show,RM210
+FSOLDTWN,Other Room Revenues,Misc. Room(s) Revenue,RM220
+FSOLDTWN,Food Revenues,Food (Breakfast),FB100
+FSOLDTWN,Food Revenues,Food (Lunch),FB110
+FSOLDTWN,Food Revenues,Food (Dinner),FB120
+FSOLDTWN,Beverage Revenues,Beverage (Breakfast),FB200
+FSOLDTWN,Beverage Revenues,Beverage (Lunch),FB210
+FSOLDTWN,Beverage Revenues,Beverage (Dinner),FB220
+FSOLDTWN,Other F&B Revenues,Room Service & Minibar,FB300
+FSOLDTWN,Other F&B Revenues,Other F&B Revenue,FB310
+FSOLDTWN,Other F&B Revenues,Room Hire,FB320
+FSOLDTWN,Miscellaneous Revenues,Laundry,MS100
+FSOLDTWN,Miscellaneous Revenues,Car Park,MS110
+FSOLDTWN,Business Centre,Equipment Rental,BC100
+FSOLDTWN,Other Income,Shop Rental,OI100
+FSOLDTWN,Other Income,Miscellaneous Others,OI110
+FSOLDTWN,Tips & Service Charge,Accrued Tips,TP100
+FSOLDTWN,Collections,Credit Card,PY100
+FSOLDTWN,Collections,Cash,PY110
+FSOLDTWN,Collections,BACS,PY120
+FSOLDTWN,Collections,City Ledger,PY130
+FSBEACH,Room Revenues,Rooms Charge,RM100
+FSBEACH,Room Revenues,Extra Bed,RM110
+FSBEACH,Other Room Revenues,Cancellation Charge,RM200
+FSBEACH,Other Room Revenues,Non-Arrival/No Show,RM210
+FSBEACH,Other Room Revenues,Misc. Room(s) Revenue,RM220
+FSBEACH,Food Revenues,Food (Breakfast),FB100
+FSBEACH,Food Revenues,Food (Lunch),FB110
+FSBEACH,Food Revenues,Food (Dinner),FB120
+FSBEACH,Beverage Revenues,Beverage (Breakfast),FB200
+FSBEACH,Beverage Revenues,Beverage (Lunch),FB210
+FSBEACH,Beverage Revenues,Beverage (Dinner),FB220
+FSBEACH,Other F&B Revenues,Room Service & Minibar,FB300
+FSBEACH,Other F&B Revenues,Other F&B Revenue,FB310
+FSBEACH,Other F&B Revenues,Room Hire,FB320
+FSBEACH,Miscellaneous Revenues,Laundry,MS100
+FSBEACH,Miscellaneous Revenues,Car Park,MS110
+FSBEACH,Business Centre,Equipment Rental,BC100
+FSBEACH,Other Income,Shop Rental,OI100
+FSBEACH,Other Income,Miscellaneous Others,OI110
+FSBEACH,Tips & Service Charge,Accrued Tips,TP100
+FSBEACH,Collections,Credit Card,PY100
+FSBEACH,Collections,Cash,PY110
+FSBEACH,Collections,BACS,PY120
+FSBEACH,Collections,City Ledger,PY130
+FSBEACH,Spa Revenues,Massage & Treatment,SP100
+FSBEACH,Spa Revenues,Spa Package,SP110
+FSBEACH,Spa Revenues,Spa Retail & Merchandise,SP120
+FSBEACH,Tips & Service Charge,Service Charge (Rooms),SC100
+FSBEACH,Tips & Service Charge,Service Charge (Others),SC110
